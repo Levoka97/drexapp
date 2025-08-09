@@ -1,0 +1,111 @@
+/* === Drex Visual Effects === */
+
+.glow-red {
+  filter: drop-shadow(0 0 20px red);
+}
+
+.glow-green {
+  filter: drop-shadow(0 0 20px lime);
+}
+
+.glow-black {
+  filter: brightness(0.2);
+}
+
+.idle {
+  opacity: 0.7;
+}
+
+.dragon-mode {
+  transform: scale(1.05) rotate(-1deg);
+  transition: transform 0.5s ease;
+}
+
+.fire-breath {
+  animation: fireGlow 1.5s ease forwards;
+}
+
+@keyframes fireGlow {
+  0% { filter: brightness(1) drop-shadow(0 0 10px orange); }
+  50% { filter: brightness(1.5) drop-shadow(0 0 30px red); }
+  100% { filter: brightness(1) drop-shadow(0 0 10px orange); }
+}
+
+/* === General Page Styling === */
+
+body {
+  font-family: Arial, sans-serif;
+  background: #1e1e1e;
+  color: white;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+#chat {
+  width: 100%;
+  max-width: 500px;
+  margin: 20px auto;
+  text-align: left;
+  background: #333;
+  padding: 20px;
+  border-radius: 10px;
+  height: 350px;
+  overflow-y: auto;
+  font-size: 25px;
+}
+
+#inputArea {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  gap: 10px;
+}
+
+#userInput {
+  flex-grow: 1;
+  padding: 14px;
+  font-size: 25px;
+  border-radius: 5px;
+  border: none;
+}
+
+#sendBtn {
+  padding: 14px 24px;
+  font-size: 18px;
+  border-radius: 5px;
+  background: #0078d7;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#sendBtn:hover {
+  background: #005fa3;
+}
+
+.message {
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.user {
+  color: #0af;
+  text-align: right;
+}
+
+.drex {
+  color: #f90;
+  text-align: left;
+}
+
+/* Styling the canvas */
+#drex-canvas {
+  background: transparent;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(255, 165, 0, 0.7);
+  display: block;
+  margin: 20px auto;
+  width: 300px;
+  height: 300px;
+}

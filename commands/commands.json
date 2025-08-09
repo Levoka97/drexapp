@@ -1,0 +1,11 @@
+
+{
+  "greet": {
+    "en": "Hello! How can I assist you?",
+    "hu": "Szia! Miben segíthetek?"
+  },
+  "glowRed": {
+    "action": "glow",
+    "color": "red"
+  }
+}

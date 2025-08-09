@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <title>Drex Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #1e1e1e;
+      color: white;
+      text-align: center;
+      margin: 0;
+      padding: 20px;
+      overflow: hidden;
+    }
+
+    #drex-canvas {
+      display: block;
+      margin: 10px auto;
+      width: 240px;
+      height: 240px;
+      background: transparent;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(255, 165, 0, 0.7);
+    }
+
+    #chat {
+      width: 100%;
+      max-width: 600px;
+      margin: 20px auto;
+      text-align: left;
+      background: #333;
+      padding: 20px;
+      border-radius: 10px;
+      height: 450px;
+      overflow-y: auto;
+      font-size: 18px;
+    }
+
+    #inputArea {
+      max-width: 600px;
+      margin: 0 auto;
+      display: flex;
+      gap: 10px;
+    }
+
+    #userInput {
+      flex-grow: 1;
+      padding: 15px;
+      font-size: 18px;
+      border-radius: 5px;
+      border: none;
+    }
+
+    #sendBtn {
+      padding: 15px 25px;
+      font-size: 18px;
+      border-radius: 5px;
+      background: #0078d7;
+      color: white;
+      border: none;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    #sendBtn:hover {
+      background: #005fa3;
+    }
+
+    .message {
+      margin-bottom: 10px;
+    }
+
+    .user {
+      color: #0af;
+      text-align: right;
+    }
+
+    .drex {
+      color: #f90;
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+
+  <canvas id="drex-canvas"></canvas>
+
+  <div id="chat"></div>
+
+  <div id="inputArea">
+    <input id="userInput" type="text" placeholder="Írj ide Drexnek..." autocomplete="off" />
+    <button id="sendBtn">Küldés</button>
+  </div>
+
+  <!-- Load only the ES module renderer -->
+  <script type="module" src="renderer.js"></script>
+
+</body>
+</html>
